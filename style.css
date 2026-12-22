@@ -158,3 +158,21 @@ body {
     opacity: .7;
     text-decoration: none;
 }
+
+@media (min-width: 48em) {
+    body {
+        background-image: url(./images/pattern-background-desktop.svg);
+    }
+    .order-summary-head h1 {
+        font-size: 1.75rem;
+    }
+    .order-summary {
+        max-width: 28.125rem;
+    }
+    .order-summary-content {
+        padding: 2.5rem;
+    }
+    .plan-text {
+        margin-left: 1.5rem;
+    }
+}
